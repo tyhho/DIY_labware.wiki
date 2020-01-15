@@ -2,7 +2,13 @@ This page describes the purpose and assemblies of the aspirator stand.
 
 # Introduction
 This aspirator stand is designed to aid researchers who have the need to pipette a layer of liquid that was fractionated by centrifugation - a process which often the demands the pipetting to be done slowly and stably so as to avoid perturbing the fractionated layers.
-In most situations, a researcher will use a Pasteur pipette / pipetteman with a tip attached, hold it steady above the tube, gradually low the 
+
+Usually, a researcher will use a plastic Pasteur pipette / pipetteman with a tip attached. He/she will hold it steady above the tube while keeping the pressure on the piston / bulb, gradually low it so that the tip is submerged at the layer of interest, and then slowly releasing the piston / bulb while trying not to introduce motion that would disrupt the layers and cause remixing of the fractionated layers. This is an exacting procedure that requires quite an amount of skill and training. It is especially painstaking if the researcher has multiple samples that need to be processed in the same manner. 
+
+This aspirator stand attempts to overcome this issue by "decoupling" the vertical motion of the pipette and the suction of the layer into two physically and temporally independent steps. When the aspirator is used, the researcher attaches an exchangeable glass pipette to an adaptor, hang on the "lift" of the stand. The lift is held in place by magnets but can be slided up and down along a "magnetic rail". The top of the glass pipette is connected air-tight to the adaptor, then through a plastic tubing, to a syringe. Once the researcher set the Z-position of the glass pipette in place, he/she can then release hands from the "lift", and then pull the syringe the suck up the liquid layer without perturbing the Z-motion. Finally, the researcher pushes the "lift" upward, removes the source tube and replaces it with a collection tube, pushes the "lift" down again, and then pushes the syringe such that the pipetted liquid layer empties into the collection tube.
+
+
+
 
 The stand was primarily designed for a 15 mL Falcon centrifuge tube but should also work with a 50 mL Falcon centrifuge tube. The tube sits at the base
 
