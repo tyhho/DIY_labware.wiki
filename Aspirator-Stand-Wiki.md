@@ -1,9 +1,6 @@
 This page describes the purpose and assemblies of the aspirator stand.
 
-![](https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png | width=100)
-
-
-![Aspirator Stand](https://github.com/tyhho/aspirator_stand/blob/master/images/AS_FrontView1.jpg | width=100)
+![Aspirator Stand](https://github.com/tyhho/aspirator_stand/blob/master/images/AS_FrontView1.jpg)
 
 # Introduction
 This aspirator stand is designed to aid researchers who have the need to pipette a layer of liquid that was fractionated by centrifugation - a process which often the demands the pipetting to be done slowly and stably so as to avoid perturbing the fractionated layers.
