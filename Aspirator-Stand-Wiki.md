@@ -5,14 +5,11 @@ This aspirator stand is designed to aid researchers who have the need to pipette
 
 Usually, a researcher will use a plastic Pasteur pipette / pipetteman with a tip attached. He/she will hold it steady above the tube while keeping the pressure on the piston / bulb, gradually low it so that the tip is submerged at the layer of interest, and then slowly releasing the piston / bulb while trying not to introduce motion that would disrupt the layers and cause remixing of the fractionated layers. This is an exacting procedure that requires quite an amount of skill and training. It is especially painstaking if the researcher has multiple samples that need to be processed in the same manner. 
 
-This aspirator stand attempts to overcome this issue by "decoupling" the vertical motion of the pipette and the suction of the layer into two physically and temporally independent steps. When the aspirator is used, the researcher attaches an exchangeable glass pipette to an adaptor, hang on the "lift" of the stand. The lift is held in place by magnets but can be slided up and down along a "magnetic rail". The top of the glass pipette is connected air-tight to the adaptor, then through a plastic tubing, to a syringe. Once the researcher set the Z-position of the glass pipette in place, he/she can then release hands from the "lift", and then pull the syringe the suck up the liquid layer without perturbing the Z-motion. Finally, the researcher pushes the "lift" upward, removes the source tube and replaces it with a collection tube, pushes the "lift" down again, and then pushes the syringe such that the pipetted liquid layer empties into the collection tube.
+This aspirator stand attempts to overcome this issue by "decoupling" the vertical motion of the pipette and the suction of the layer into two physically and temporally independent steps. When the aspirator is used, the researcher first places the centrifuged tube onto the designated slot on the base and removes that cap. The researcher then attaches an exchangeable glass pipette to an adaptor, which hangs on the "lift" of the stand. The lift is held in place by magnets but can be slided up and down along a "magnetic rail". The top of the glass pipette is connected air-tight to the adaptor, then through a plastic tubing, to a syringe. Once the researcher set the Z-position of the glass pipette in place, he/she can then release hands from the "lift", and then pull the syringe to suck up the liquid layer of interest without perturbing the Z-motion. Finally, the researcher pushes the "lift" upward, removes the source tube and replaces it with a collection tube, pushes the "lift" down again, and then pushes the syringe such that the pipetted liquid layer empties into the collection tube.
 
+The stand was primarily designed for a 15 mL Falcon centrifuge tube but should also work with a 50 mL Falcon centrifuge tube. To avoid cross contamination between samples and the tubings, a 22 µm filter is fitted between the adaptor and the tubing. This is identical to that most electronic pipette aids.
 
-
-
-The stand was primarily designed for a 15 mL Falcon centrifuge tube but should also work with a 50 mL Falcon centrifuge tube. The tube sits at the base
-
-# Background
+This invention was a response to a need mentioned in white blood cells extraction from whole blood, and has been successfully tested for that purpose.
 
 #Materials
 * Plastics for 3D Printing
@@ -29,8 +26,8 @@ The stand was primarily designed for a 15 mL Falcon centrifuge tube but should a
 (note: for the last 4 items, any combinations of products from different bands are acceptable as long as the joins are air-tight)
 
 Acknowledgement
-Greg Sutton (University of Edinburgh) was the 
+Greg Sutton (University of Edinburgh) described the need in repetitive white blood cells extractions from multiple samples.
 
-Rose Rae (iBioE, University of Edinburgh) came up with the idea of salvaging the silicone stripette holder from a broken pipette aid. Credits to her to make this stand feasible in the first place.
+Rose Rae (iBioE, University of Edinburgh) came up with the idea of salvaging the silicone serological pipette holder from a broken pipette aid. Credits to her to make this stand feasible in the first place.
 
 Dr. Logan Mackey (School of Chemistry, University of Edinburgh) provided access to a reliable 3D printing as well as materials, and set up print settings to yield the 3D parts shown here.
