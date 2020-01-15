@@ -2,14 +2,14 @@ This page describes the purpose and assemblies of the aspirator stand.
 
 <div class="row">
   <div class="column">
-    <img src="https://github.com/tyhho/aspirator_stand/blob/master/images/AS_FrontView1.jpg" alt="Aspirator Stand Front View 1" align="middle" width="200"> 
+    <img src="https://github.com/tyhho/aspirator_stand/blob/master/images/AS_FrontView1.jpg" alt="Aspirator Stand Front View 1" align="middle" width="100"> 
 </div>
   <div class="column">
-    <img src="https://github.com/tyhho/aspirator_stand/blob/master/images/AS_FrontView2.jpg" alt="Aspirator Stand Front View 2" align="middle" width="200">
+    <img src="https://github.com/tyhho/aspirator_stand/blob/master/images/AS_FrontView2.jpg" alt="Aspirator Stand Front View 2" align="middle" width="100">
   </div>
   <div class="column">
     <img src="https://github.com/tyhho/aspirator_stand/blob/master/images/AS_BackView.jpg" alt="Aspirator Stand Back View" 
-  align="middle" width="200">
+  align="middle" width="100">
   </div>
 </div>
 
