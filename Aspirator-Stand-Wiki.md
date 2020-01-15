@@ -1,6 +1,6 @@
 This page describes the purpose and assemblies of the aspirator stand.
 
-<a href="url"><img src="https://github.com/tyhho/aspirator_stand/blob/master/images/AS_FrontView1.jpg" align="middle" width="100" ></a>
+<a href="url"><img src="https://github.com/tyhho/aspirator_stand/blob/master/images/AS_FrontView1.jpg" align="middle" width="300" ></a>
 
 # Introduction
 This aspirator stand is designed to aid researchers who have the need to pipette a layer of liquid that was fractionated by centrifugation - a process which often the demands the pipetting to be done slowly and stably so as to avoid perturbing the fractionated layers.
@@ -12,6 +12,11 @@ This aspirator stand attempts to overcome this issue by "decoupling" the vertica
 The stand was primarily designed for a 15 mL Falcon centrifuge tube but should also work with a 50 mL Falcon centrifuge tube. To avoid cross contamination between samples and the tubings, a 22 µm filter is fitted between the adaptor and the tubing. This is identical to that most electronic pipette aids.
 
 This invention was a response to a need mentioned in white blood cells extraction from whole blood, and has been successfully tested for that purpose.
+
+## Customization
+The initial workable design shown above considered the issue that the magnetic rail might not be high enough. This might happen if the liquid layer to pipette is located at the very top end of the tube. A quick solution would be to insert plastic stacks underneath the rail to shift the operable range of pipetting higher, as shown below. However, if a longer range is desired, users can purchase longer pieces of magnetic steel sheets and adjust the 3D files directly.
+<a href="url"><img src="https://github.com/tyhho/aspirator_stand/blob/master/images/AS_FrontViewHigherRails.jpg
+" align="middle" width="300" ></a>
 
 # Materials
 * PLA Plastics for 3D Printing
@@ -27,7 +32,10 @@ This invention was a response to a need mentioned in white blood cells extractio
 
 (note: for the last 4 items, any combinations of products from different bands are acceptable as long as the joins are air-tight)
 
-Acknowledgement
+# Assembly
+Print all 
+
+# Acknowledgement
 Greg Sutton (University of Edinburgh) described the need in repetitive white blood cells extractions from multiple samples.
 
 Rose Rae (iBioE, University of Edinburgh) came up with the idea of salvaging the silicone serological pipette holder from a broken pipette aid. Credits to her to make this stand feasible in the first place.
