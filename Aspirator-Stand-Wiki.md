@@ -11,8 +11,8 @@ The stand was primarily designed for a 15 mL Falcon centrifuge tube but should a
 
 This invention was a response to a need mentioned in white blood cells extraction from whole blood, and has been successfully tested for that purpose.
 
-#Materials
-* Plastics for 3D Printing
+# Materials
+* PLA Plastics for 3D Printing
 * M5 x 25 mm machine Screws and Nuts
 * 150 * 50 * 2mm 430 steel plate x 1
 * 50 * 50 * 2mm 430 steel plate x 1
