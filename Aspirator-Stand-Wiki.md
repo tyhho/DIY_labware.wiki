@@ -1,5 +1,8 @@
 This page describes the purpose and assemblies of the aspirator stand.
 
+![](https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png | width=100)
+
+
 ![Aspirator Stand](https://github.com/tyhho/aspirator_stand/blob/master/images/AS_FrontView1.jpg | width=100)
 
 # Introduction
