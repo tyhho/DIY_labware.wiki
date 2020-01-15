@@ -1,5 +1,18 @@
 This page describes the purpose and assemblies of the aspirator stand.
 
+<div class="row">
+  <div class="column">
+    <img src="https://github.com/tyhho/aspirator_stand/blob/master/images/AS_FrontView1.jpg" alt="Aspirator Stand Front View 1" align="middle" width="200"> 
+</div>
+  <div class="column">
+    <img src="https://github.com/tyhho/aspirator_stand/blob/master/images/AS_FrontView2.jpg" alt="Aspirator Stand Front View 2" align="middle" width="200">
+  </div>
+  <div class="column">
+    <img src="https://github.com/tyhho/aspirator_stand/blob/master/images/AS_BackView.jpg" alt="Aspirator Stand Back View" 
+  align="middle" width="200">
+  </div>
+</div>
+
 <a><img src="https://github.com/tyhho/aspirator_stand/blob/master/images/AS_FrontView1.jpg" align="middle" width="300" ></a>
 
 # Introduction
@@ -16,7 +29,7 @@ This invention was a response to a need mentioned in white blood cells extractio
 ## Customization
 The initial workable design shown above considered the issue that the magnetic rail might not be high enough. This might happen if the liquid layer to pipette is located at the very top end of the tube. A quick solution would be to insert plastic stacks underneath the rail to shift the operable range of pipetting higher, as shown below. However, if a longer range is desired, users can purchase longer pieces of magnetic steel sheets and adjust the 3D files directly.
 
-<a href="url"><img src="https://github.com/tyhho/aspirator_stand/blob/master/images/AS_FrontViewHigherRails.jpg" align="middle" width="300" ></a>
+<a><img src="https://github.com/tyhho/aspirator_stand/blob/master/images/AS_FrontViewHigherRails.jpg" align="middle" width="300" ></a>
 
 # Materials
 * PLA Plastics for 3D Printing
