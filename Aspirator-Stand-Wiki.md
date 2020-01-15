@@ -38,6 +38,7 @@ For the items #6 - #10, any combinations of products from different bands are ac
 * The **Base** and **Body_Part1** are assembled together via 8 screws and nuts. The direction of the nuts should not matter. If the holes for the screws were too tight, it might be necessary to drill them open a little.
 * **Body_Part1** and **Body_Part2** must be joined prior to insertion of the magnetic steel into the socket. The 3D printed parts should snap to each other directly, like below:
 <img src="https://github.com/tyhho/aspirator_stand/blob/master/images/AS_BackViewBodyPart2.jpg" alt="Aspirator Stand Back View" width="300">
+
 * The design of the **lift** was specifically designed for the rubber insert from a broken pipette aid. Using a different substitute will necessitate a redesign of the **lift**.
 
 # Acknowledgement
