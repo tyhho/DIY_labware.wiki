@@ -1,34 +1,5 @@
 This page describes the purpose and assemblies of the aspirator stand.
-<style>
-* {
-  box-sizing: border-box;
-}
-
-.column {
-  float: left;
-  width: 33.33%;
-  padding: 5px;
-}
-
-/* Clearfix (clear floats) */
-.row::after {
-  content: "";
-  clear: both;
-  display: table;
-}
-</style>
-<div class="row">
-  <div class="column">
-    <img src="https://github.com/tyhho/aspirator_stand/blob/master/images/AS_FrontView1.jpg" alt="Aspirator Stand Front View 1" width="100"> 
-</div>
-  <div class="column">
-    <img src="https://github.com/tyhho/aspirator_stand/blob/master/images/AS_FrontView2.jpg" alt="Aspirator Stand Front View 2" width="100">
-  </div>
-  <div class="column">
-    <img src="https://github.com/tyhho/aspirator_stand/blob/master/images/AS_BackView.jpg" alt="Aspirator Stand Back View" width="100">
-  </div>
-</div>
-
+| <img src="https://github.com/tyhho/aspirator_stand/blob/master/images/AS_FrontView1.jpg" alt="Aspirator Stand Front View 1" width="200"> | <img src="https://github.com/tyhho/aspirator_stand/blob/master/images/AS_FrontView2.jpg" alt="Aspirator Stand Front View 2" width="200"> |<img src="https://github.com/tyhho/aspirator_stand/blob/master/images/AS_BackView.jpg" alt="Aspirator Stand Back View" width="200">|
 
 # Introduction
 This aspirator stand is designed to aid researchers who have the need to pipette a layer of liquid that was fractionated by centrifugation - a process which often the demands the pipetting to be done slowly and stably so as to avoid perturbing the fractionated layers.
