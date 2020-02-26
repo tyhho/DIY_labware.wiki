@@ -1,8 +1,6 @@
-# Colony Picking Assistant (CFA)
-
 The CFA is a tool for trackable colony picking into a 96-well flat bottom plate. This wiki page details the recommended steps for utilizing it.
 
-## Background
+# Background
 
 **Just venting, feel free to skip the entire section.**
 
@@ -22,7 +20,7 @@ To counter that one has to slow down considerably so as to mentally track the pr
 
 The CFA do all of the above.
 
-## Dependency and preparations
+# Dependency and preparations
 
 The CFA requires autoclaved TipOne 200 µL tips and the accompanying iconic yellow inserts to operate.
 
@@ -57,6 +55,6 @@ Prepare 96-well flat bottom plates filled with an appropriate amount fresh media
 
 7. Return to Step 1. For environmental-friendly labs, used yellow insert can be sterilized by leaving them overnight in Virkon, followed by rinsing with water and then autoclaving. For my project though cross-contamination cannot be tolerated and so I dispose the yellow insert together with the tips in Step 6.
 
-## Acknowledgement
+# Acknowledgement
 
 I thank Dr. Logan Mackay (Mass Spectrometry Facility, University of Edinburgh)  for providing access to a 3D printer, and Yang Liu (Wang lab, University of Edinburgh) for demonstrating the procedures while I film the actions.
