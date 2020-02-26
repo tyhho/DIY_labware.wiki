@@ -2,7 +2,7 @@ The CFA is a tool for trackable colony picking into a 96-well flat bottom plate.
 
 # Background
 
-**Just venting, feel free to skip the entire section.**
+**Just venting, please feel free to skip the entire section.**
 
 Colony picking to screen candidate clones is an indispensable part throughout my PhD. Colony picking robots are not affordable for us though, and DIY automated solutions require heavy investment into image processing + developing customized hardwares for the OT-2. These are not justifiable when a PhD student is **just** picking around 2 to 6 96-well plates (~100 to 500 something colonies). The repetitiveness of a boring task was without question excruciating, yet it was nothing compared to the nightmare of making mistakes when traversing the rows and columns of a plate. Like most other microbiologists, I used to pick *E. coli* colonies using autoclaved wooden toothpicks, disposable loops or tips. Pick a colony, dip it into fresh medium, pull it out, and then discard the consumable. This works well for a small amount of test tubes, but when applying to plates, two mistakes frequently happen:
 
