@@ -27,33 +27,46 @@ The CFA requires autoclaved TipOne 200 µL tips and the accompanying iconic yell
 
 Prepare 96-well flat bottom plates filled with an appropriate amount fresh media. 200 µL per well is strongly recommended and 150 µL should be the minimum. Sterilize a clear bench by wiping with 75% ethanol. Autoclave an empty, yellow TipOne tip rack insert.
 
-## Recommended instructions
+# Recommended instructions
 
 1.  Put the CFA on top and insert an empty, sterile yellow TipOne tip rack insert into the slot. 
 
 <img src="https://github.com/tyhho/DIY_labware/blob/master/diy_labware_images/CFA_Step1.gif" alt="CFA Step 1" width="500">
 
+
+
 2. Get a tip from an autoclaved tip box, pick a colony, and then drop the tip into an empty slot on the yellow tip rack insert. Repeat the process until the rack is full.
 
 <img src="https://github.com/tyhho/DIY_labware/blob/master/diy_labware_images/CFA_Step2.gif" alt="CFA Step 2" width="500">
+
+
 
 3. Take the lid off from a 96-well flat bottom plate. Align the CFA with tips over the 96-well plate, and slowly lower the CFA such that the bottom of the tips are submerged into the media.
 
 <img src="https://github.com/tyhho/DIY_labware/blob/master/diy_labware_images/CFA_Step3.gif" alt="CFA Step 3" width="500">
 
+
+
 4. Orbitally shake the entire assembly to facilitate the inoculation. Theoretically the step can be skipped but my OCD always force me to do so.
 
 <img src="https://github.com/tyhho/DIY_labware/blob/master/diy_labware_images/CFA_Step4.gif" alt="CFA Step 4" width="500">
+
+
 
 5. Slowly, gently and carefully lift the CFA + tips complex from the plate. Take note that no liquid is dripping from the tips as you move the CFA away. So long as the medium is not too vicious, e.g. LB, liquid spills or drips should not happen at all.
 
 <img src="https://github.com/tyhho/DIY_labware/blob/master/diy_labware_images/CFA_Step5.gif" alt="CFA Step 5" width="500">
 
+
+
 6. Take the CFA complex with tips to the nearest biological waste bin, and rotate it so as to empty the tips. Remove the used yellow tip rack insert. 
 
 <img src="https://github.com/tyhho/DIY_labware/blob/master/diy_labware_images/CFA_Step6.gif" alt="CFA Step 6" width="500">
 
+
+
 7. Return to Step 1. For environmental-friendly labs, used yellow insert can be sterilized by leaving them overnight in Virkon, followed by rinsing with water and then autoclaving. For my project though cross-contamination cannot be tolerated and so I dispose the yellow insert together with the tips in Step 6.
+
 
 # Acknowledgement
 
